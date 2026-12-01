@@ -1,0 +1,189 @@
+# =============================================================================
+# BEHINTECK — .gitignore
+# Rule 1: never commit secrets. Rule 2: never commit generated or vendored code.
+# Rule 3: never commit proprietary source material pulled from Dropbox.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# SECRETS & CREDENTIALS  (highest priority — see docs/TECHNICAL_DATA_POLICY.md)
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.env
+secrets.*
+credentials.*
+auth.json
+wp-config.php
+wp-config-local.php
+wp-config-production.php
+wp-config-staging.php
+*salt*.php
+*.key
+*.pem
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.ppk
+.htpasswd
+.netrc
+.git-credentials
+*.sql
+*.sql.gz
+*.sql.bz2
+*.sql.zip
+*.dump
+*backup*.tar.gz
+/db/dumps/
+/backups/
+
+# Exception to the `*.sql` rule above: schema migrations are reviewable source code,
+# not data dumps, and MUST stay tracked. Canonical location is the plugin's own
+# migrations directory (see docs/DATABASE_PLAN.md section 10.1).
+!plugins/behinteck-core/migrations/*.sql
+!plugins/behinteck-core/migrations/**/*.sql
+!wp-content/plugins/behinteck-core/migrations/*.sql
+!wp-content/plugins/behinteck-core/migrations/**/*.sql
+
+# -----------------------------------------------------------------------------
+# WORDPRESS CORE & RUNTIME
+# -----------------------------------------------------------------------------
+/wordpress/
+/wp-admin/
+/wp-includes/
+/wp-content/uploads/
+/wp-content/upgrade/
+/wp-content/upgrade-temp-backup/
+/wp-content/cache/
+/wp-content/backup*/
+/wp-content/blogs.dir/
+/wp-content/advanced-cache.php
+/wp-content/object-cache.php
+/wp-content/db.php
+/wp-content/debug.log
+/wp-content/mu-plugins/
+/wp-content/languages/
+sitemap.xml
+sitemap.xml.gz
+wp-cli.local.yml
+
+# Third-party plugins and themes are managed by Composer, not committed.
+# Our own plugin/theme are explicitly re-included below.
+/wp-content/plugins/*
+!/wp-content/plugins/behinteck-core/
+/wp-content/themes/*
+!/wp-content/themes/behinteck/
+
+# -----------------------------------------------------------------------------
+# PRIVATE RUNTIME STORAGE (must never be web-accessible or committed)
+# -----------------------------------------------------------------------------
+/private/
+/storage/
+/rfq-attachments/
+/licensed-standards/
+
+# -----------------------------------------------------------------------------
+# DROPBOX / SOURCE MATERIAL  (proprietary; Dropbox is the system of record)
+# -----------------------------------------------------------------------------
+/dropbox/
+/dropbox-cache/
+/source-material/
+*.docx
+*.xlsx
+*.pptx
+*.doc
+*.xls
+*.ppt
+
+# -----------------------------------------------------------------------------
+# DEPENDENCIES
+# -----------------------------------------------------------------------------
+/vendor/
+node_modules/
+.pnp.*
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+
+# -----------------------------------------------------------------------------
+# BUILD OUTPUT
+# -----------------------------------------------------------------------------
+/dist/
+/build/
+/out/
+*.map
+*.min.js.map
+*.min.css.map
+.parcel-cache/
+.vite/
+.turbo/
+
+# -----------------------------------------------------------------------------
+# TOOLING CACHES & REPORTS
+# -----------------------------------------------------------------------------
+.phpunit.result.cache
+.phpunit.cache/
+.phpcs-cache
+.php-cs-fixer.cache
+.phpstan.cache/
+/coverage/
+clover.xml
+coverage.xml
+junit.xml
+.psalm/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# -----------------------------------------------------------------------------
+# EDITORS & OS
+# -----------------------------------------------------------------------------
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.sample.json
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# -----------------------------------------------------------------------------
+# LOGS & TEMP
+# -----------------------------------------------------------------------------
+*.log
+logs/
+npm-debug.log*
+yarn-error.log*
+debug.log
+error_log
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+*.rej
+
+# -----------------------------------------------------------------------------
+# LOCAL DEV ENVIRONMENT
+# -----------------------------------------------------------------------------
+docker-compose.override.yml
+.lando.local.yml
+.ddev/
+.vagrant/
+*.local
