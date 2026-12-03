@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-02",
+  "policy": "Representative conceptual visuals only. Never presented as genuine warehouse stock, CAD, or mill photography.",
+  "assets": [
+    { "filename": "preview/assets/renders/titanium-bar.png", "source": "Arena generate_image", "classification": "AI-generated conceptual artwork", "license": "Project internal", "intended_use": "Titanium Bar representative visual" },
+    { "filename": "preview/assets/renders/titanium-sheet.png", "source": "Arena generate_image", "classification": "AI-generated conceptual artwork", "license": "Project internal", "intended_use": "Titanium Sheet representative visual" },
+    { "filename": "preview/assets/renders/titanium-tube.png", "source": "Arena generate_image", "classification": "AI-generated conceptual artwork", "license": "Project internal", "intended_use": "Titanium Tube representative visual" },
+    { "filename": "preview/assets/renders/titanium-pipe.png", "source": "Arena generate_image", "classification": "AI-generated conceptual artwork", "license": "Project internal", "intended_use": "Titanium Pipe representative visual" },
+    { "filename": "preview/assets/renders/titanium-wire.png", "source": "Arena generate_image", "classification": "AI-generated conceptual artwork", "license": "Project internal", "intended_use": "Titanium Wire representative visual" },
+    { "filename": "preview/assets/renders/titanium-forging.png", "source": "Arena generate_image", "classification": "AI-generated conceptual artwork", "license": "Project internal", "intended_use": "Titanium Forging Ring/Disc representative visual" },
+    { "filename": "preview/assets/renders/titanium-tubesheet.png", "source": "Arena generate_image", "classification": "AI-generated conceptual artwork", "license": "Project internal", "intended_use": "Titanium Tubesheet representative visual" }
+  ]
+}

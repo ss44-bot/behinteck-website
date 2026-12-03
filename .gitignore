@@ -50,6 +50,22 @@ id_ed25519
 !wp-content/plugins/behinteck-core/migrations/*.sql
 !wp-content/plugins/behinteck-core/migrations/**/*.sql
 
+# B1 development runtime — schema migrations are reviewable source code and MUST
+# stay tracked (same rule as the plugin migrations above).
+!db/migrations/*.sql
+!db/migrations/**/*.sql
+
+# -----------------------------------------------------------------------------
+# B1 LOCAL DATABASE ARTIFACTS — never commit live data, backups or WAL files.
+# The schema (db/migrations) and seeds (db/seed.js) ARE tracked; the data is not.
+# -----------------------------------------------------------------------------
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+/db/behinteck.sqlite
+/db/backups/
+
 # -----------------------------------------------------------------------------
 # WORDPRESS CORE & RUNTIME
 # -----------------------------------------------------------------------------
