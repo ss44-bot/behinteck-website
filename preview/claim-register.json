@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-02",
+  "policy": "No technical claim is marked Verified without a licensed standard edition or verified source. All unverified claims are explicitly Pending Verification.",
+  "claims": [
+    {
+      "category": "titanium-bar",
+      "claim": "Wrought bar stock produced by forging, rolling, or extrusion; VAR melting is typical for aerospace/critical grades.",
+      "classification": "Typical / Grade-dependent",
+      "source": "General titanium metallurgy / ASTM B348 scope (identifier only)",
+      "verification_status": "Pending Verification"
+    },
+    {
+      "category": "titanium-sheet",
+      "claim": "Flat-rolled sheet distinct from heavy plate per applicable product standard and dimensional/tolerance specification.",
+      "classification": "Product-dependent",
+      "source": "ASTM B265 scope (identifier only)",
+      "verification_status": "Pending Verification"
+    },
+    {
+      "category": "titanium-tube",
+      "claim": "Seamless or welded hollow tubing commonly designated by OD x WT; Pilger cold rolling or TIG/laser welding are typical routes.",
+      "classification": "Typical / Product-dependent",
+      "source": "ASTM B338 / B862 scope (identifier only)",
+      "verification_status": "Pending Verification"
+    },
+    {
+      "category": "titanium-pipe",
+      "claim": "Process piping commonly designated by NPS/Schedule (or OD x WT where specified); RT/UT/hydrostatic testing are order/standard-dependent.",
+      "classification": "Typical / Order-specific",
+      "source": "ASTM B861 / B862 scope (identifier only)",
+      "verification_status": "Pending Verification"
+    },
+    {
+      "category": "titanium-wire",
+      "claim": "Drawn wire in spool, coil, or straight cut lengths for welding, fasteners, springs, or mesh.",
+      "classification": "Typical",
+      "source": "ASTM B863 scope (identifier only)",
+      "verification_status": "Pending Verification"
+    },
+    {
+      "category": "titanium-forging",
+      "claim": "Open-die forged discs and rolled seamless rings; UT and macro/microstructure evaluation are order/standard-dependent.",
+      "classification": "Product-dependent / Order-specific",
+      "source": "ASTM B381 scope (identifier only)",
+      "verification_status": "Pending Verification"
+    },
+    {
+      "category": "titanium-tubesheet",
+      "claim": "Independent product category referencing plate/forging as base material and machined_component as manufacturing form.",
+      "classification": "Architecture / Owner-confirmed",
+      "source": "Owner confirmation + IN001",
+      "verification_status": "Pending Verification"
+    }
+  ]
+}
